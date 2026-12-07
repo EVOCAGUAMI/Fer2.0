@@ -4,7 +4,7 @@
 const CONFIG = {
   // Lunes 7 de diciembre de 2026, 7:00 pm en Ciudad de México (UTC-6, sin horario de verano)
   // = martes 8 de diciembre de 2026, 01:00 UTC. En Date.UTC los meses empiezan en 0 (11 = diciembre).
-  unlockAt: Date.UTC(2026, 11, 8, 1, 0, 0),
+  unlockAt: Date.UTC(2026, 11, 6, 1, 0, 0),
 
   to: "Fer",
   lines: [
