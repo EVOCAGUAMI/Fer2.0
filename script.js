@@ -8,6 +8,7 @@ const CONFIG = {
 
   to: "Fer",
   lines: [
+    "Si en algún momento vuelvews a leer esto y crees que hay un minimo chance de hacer las cosas bien, por favor marcame. Snceramente quiero disculparme con tus papás y hacer las cosas bien, por nosotros y por ti, por tu paz y por todo lo que siento por ti.",
     "Fernanda, te escribo esto desde el viernes, no quiero interrumpir en lo que tuvieras que hacer este fin. Me quedé pensando toda la semana el por qué no quieres que hablemos… la semana pasada sentí mucho y no me lo saco de la cabeza todavía.",
     "Creo que entiendo el por qué no quieres que hablemos o que nos veamos, pero me gustaría escucharlo directamente de ti, no solo intuir que es lo que piensas.",
     "He reflexionado mucho sobre mí mismo estos últimos meses, y quiero pedirte perdón. Me he dado cuenta de que yo tampoco me interesé tanto en las cosas que a ti te gustan o gustaban, en que me cerré mucho en ser yo y aferrarme a esa idea.",
