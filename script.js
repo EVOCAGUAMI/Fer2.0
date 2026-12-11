@@ -8,7 +8,7 @@ const CONFIG = {
 
   to: "Fer",
   lines: [
-    "Si en algún momento vuelves a leer esto y crees que hay un minimo chance de hacer las cosas bien, por favor márcame. Sinceramente quiero disculparme con tus papás y hacer las cosas bien, por nosotros y por ti, por tu paz y por todo lo que siento por ti. Si lees creo que piensas lo mismo que yo, y quiero que sepas que de verdad quiero elegirte, pero esto es algo que los dos tenemos que hacer. No quiero que dejes de lado a tu familia, pero se que yo todavía puedo hacer algo más por nosotros.",
+    "Si en algún momento vuelves a leer esto y crees que hay un minimo chance de hacer las cosas bien, por favor márcame. Sinceramente quiero disculparme con tus papás y hacer las cosas bien, por nosotros y por ti, por tu paz y por todo lo que siento por ti. Si lees creo que piensas lo mismo que yo, y quiero que sepas que de verdad quiero elegirte, pero esto es algo que los dos tenemos que hacer. No quiero que dejes de lado a tu familia, pero se que yo todavía puedo hacer algo más por nosotros. Te amo Chinos <3",
     "Fernanda, te escribo esto desde el viernes, no quiero interrumpir en lo que tuvieras que hacer este fin. Me quedé pensando toda la semana el por qué no quieres que hablemos… la semana pasada sentí mucho y no me lo saco de la cabeza todavía.",
     "Creo que entiendo el por qué no quieres que hablemos o que nos veamos, pero me gustaría escucharlo directamente de ti, no solo intuir que es lo que piensas.",
     "He reflexionado mucho sobre mí mismo estos últimos meses, y quiero pedirte perdón. Me he dado cuenta de que yo tampoco me interesé tanto en las cosas que a ti te gustan o gustaban, en que me cerré mucho en ser yo y aferrarme a esa idea.",
